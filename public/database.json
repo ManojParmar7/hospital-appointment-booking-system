@@ -1,0 +1,13 @@
+{
+    "appointments": [],
+    "users": [
+        {
+            "id": "admin-1",
+            "email": "admin@example.com",
+            "password": "admin123",
+            "role": "admin",
+            "name": "Admin User"
+        }
+    ],
+    "currentUser": null
+}
